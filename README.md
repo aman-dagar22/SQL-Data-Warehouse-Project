@@ -101,17 +101,4 @@ data-warehouse-project/
 └── requirements.txt                    # Dependencies and requirements for the project
 ``
 
-## 🛡️ License
 
-This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
-
-## 🌟 About Me
-
-Hey there! 👋 I’m DISHA SINGH— part analyst, part data detective, and full-time fan of turning chaos into clarity. I built this project to show how raw, messy CSV files can be transformed into sleek, business-ready dashboards… kind of like giving data a spa day 🧖‍♀️📊.
-
-💬 A little about me:
-
-🛠 I love designing data pipelines that actually work — no duct tape involved.
-📦 I believe in the power of good data models (Star Schema = ⭐️ of my heart).
-📈 My happy place is writing SQL queries that answer the unspoken business question.
-🎯 I enjoy finding hidden patterns, weird anomalies, and “aha!” insights in datasets.
